@@ -1,0 +1,37 @@
+{
+  "teencode_tokens": [
+    "bt",
+    "cx",
+    "dc",
+    "hok",
+    "hông",
+    "iu",
+    "j",
+    "k",
+    "khum",
+    "ko",
+    "mik",
+    "mn",
+    "ny",
+    "r",
+    "v",
+    "z",
+    "đc"
+  ],
+  "slang_tokens": [
+    "flex",
+    "haha",
+    "huhu",
+    "hóng",
+    "lụy",
+    "vcl",
+    "vl",
+    "vãi",
+    "xỉu",
+    "đỉnh"
+  ],
+  "short": "<=10 whitespace tokens",
+  "emoji_heavy": ">=2 emoji matches using emoji.emoji_list",
+  "nonstandard_surface": "Repeated punctuation or a letter repeated >=3 times; not a complete syntax detector",
+  "emoji_package_version": "2.15.0"
+}

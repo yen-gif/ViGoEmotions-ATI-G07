@@ -1,0 +1,28 @@
+{
+  "rq1": {
+    "architecture": "BiLSTM selected at midterm using validation Macro-F1 at 0.5",
+    "checkpoint_priority": "Use the hash-verified original if available before freezing. Otherwise use the independently trained CPU recovery run, reported separately with its own validation probabilities, thresholds and environment.",
+    "seed": 42, "validation_selection": "Macro-F1 at 0.5, earlier epoch on tie", "patience": 3,
+    "epochs_max": 12, "train_budget": "all 16,529 cleaned train examples",
+    "grid": "0.05 to 0.95 inclusive in increments of 0.05", "tie_break": "closest to 0.5 then higher", "score_tie_tolerance": 1e-12,
+    "absent_label_threshold": 1.000001, "threshold_comparison": ">=", "fallback_label": null,
+    "primary_comparison": "per-label minus fixed on unweighted 28-label Macro-F1",
+    "audit": "20 FN and 20 FP for per-label with numpy default_rng(42), without replacement within each type",
+    "train_pairs": 3, "frequency_tiers": "head >=1500; mid 800..1499; tail <800 using cleaned train",
+    "strata": "0,1,2,3,4+ true labels; zero instances recorded with undefined metrics",
+    "bootstrap": "paired resampling of complete test rows with replacement, 2000 draws, percentile interval, seed 42. Conditional on the trained checkpoint and thresholds."
+  },
+  "rq3": {
+    "model": "uitnlp/visobert", "seed": 42, "epochs": 12, "lr": 0.00005,
+    "optimizer": "AdamW", "weight_decay": 0.01, "warmup": "first epoch; then linear decay", "dropout": 0.2,
+    "max_length": 128, "batch_size": 16, "accumulation": 2, "clip_grad_norm": 1.0,
+    "tokenization": "checkpoint tokenizer; NFC and whitespace normalization; retain emoji and informal spelling",
+    "run_order": ["bce", "class_balanced", "paper_weighted"],
+    "conditions": "standard BCE, effective-number class-balanced binary cross entropy with positive/negative weights normalized by expected training loss weight per label, paper-inspired positive-weighted BCE",
+    "beta": 0.9999,
+    "selection": "best validation Macro-F1 at 0.5 per training condition. Earlier epoch on tie.",
+    "primary_rq3": "difference in tail Macro-F1 of class_balanced vs bce, fixed 0.5. Repeat this contrast under validation-selected per-label thresholds as secondary.",
+    "benchmark_candidate": "best validation Macro-F1 over the three training conditions and three stated decoding strategies, ties by run_order then fixed/global/per_label; freeze all choices before test.",
+    "notes": "Train only after RQ1 is complete and audited. No further training decisions use test scores or examples. Paper number is an external reference, not a paired experimental control."
+  }
+}

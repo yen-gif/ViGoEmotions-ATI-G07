@@ -1,0 +1,31 @@
+label,precision,recall,f1
+amusement,71.03,81.28,75.81
+excitement,56.84,55.1,55.96
+joy,60.25,70.59,65.01
+love,62.57,78.32,69.57
+desire,45.56,51.25,48.24
+optimism,66.88,73.94,70.23
+caring,63.69,71.33,67.3
+pride,73.17,69.77,71.43
+admiration,50.93,54.46,52.63
+gratitude,80.51,87.96,84.07
+relief,49.37,65.0,56.12
+approval,66.1,67.83,66.95
+realization,45.54,48.42,46.94
+surprise,57.95,60.0,58.96
+curiosity,64.42,67.0,65.69
+confusion,47.78,51.19,49.43
+fear,70.3,72.45,71.36
+nervousness,50.53,50.0,50.26
+remorse,73.49,70.11,71.76
+embarrassment,77.31,85.98,81.42
+disappointment,47.27,52.79,49.88
+sadness,65.82,82.61,73.26
+grief,58.04,75.58,65.66
+disgust,48.73,54.61,51.51
+anger,60.2,62.43,61.3
+annoyance,58.18,65.31,61.54
+disapproval,36.79,34.82,35.78
+neutral,45.05,43.1,44.05
+macro avg,59.08,64.4,61.5
+weighted avg,60.23,66.84,63.26
