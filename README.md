@@ -1,12 +1,38 @@
 # ViGoEmotions | ATI Project 02 | Group 07
 
-**Class:** 62FIT4ATI-CLC03. **Group GitHub repository:** URL to be supplied by Group 07.
+**Class:** 62FIT4ATI-CLC03  
+**Group GitHub repository:** [yen-gif/ViGoEmotions-ATI-G07](https://github.com/yen-gif/ViGoEmotions-ATI-G07)
 
 This directory contains the runnable source, recorded configurations, split IDs, predictions and evidence for the English report. The compulsory RQ1 compares three thresholds on one independently fitted BiLSTM checkpoint. RQ2–RQ5 are follow-ups on the same supplied split. Sample IDs allow local review against the licensed dataset. The authors' dataset and repository below are external sources.
 
+## Project files
+
+| Location | Contents |
+|---|---|
+| [notebooks/](https://github.com/yen-gif/ViGoEmotions-ATI-G07/tree/main/notebooks) | Four notebooks in reading order, from preprocessing to the extension results. |
+| [src/](https://github.com/yen-gif/ViGoEmotions-ATI-G07/tree/main/src) and [requirements.txt](https://github.com/yen-gif/ViGoEmotions-ATI-G07/blob/main/requirements.txt) | Training, scoring and replay scripts, with dependencies for the CPU workflow. |
+| [configs/](https://github.com/yen-gif/ViGoEmotions-ATI-G07/tree/main/configs) and [splits/](https://github.com/yen-gif/ViGoEmotions-ATI-G07/tree/main/splits) | Evaluation protocols, label mapping and sample IDs for reproducing the splits. |
+| [results/](https://github.com/yen-gif/ViGoEmotions-ATI-G07/tree/main/results) | Saved predictions, metrics, figures and environment records. |
+| [midterm/](https://github.com/yen-gif/ViGoEmotions-ATI-G07/tree/main/midterm) | Archived preprocessing and validation evidence. |
+| [extensions/](https://github.com/yen-gif/ViGoEmotions-ATI-G07/tree/main/extensions) | Extension code, configurations and results. |
+
+### Browse the archived results
+
+- [Midterm results (80 files)](https://github.com/yen-gif/ViGoEmotions-ATI-G07/tree/main/midterm/ViGoEmotions_KetQua_Midterm) include the data audit, exploratory analysis, split protocol and validation results.
+- [ViSoBERT three-seed results (32 files)](https://github.com/yen-gif/ViGoEmotions-ATI-G07/tree/main/extensions/metadata/ViGoEmotions_3Seeds_Results) include the [per-seed comparison](https://github.com/yen-gif/ViGoEmotions-ATI-G07/blob/main/extensions/metadata/ViGoEmotions_3Seeds_Results/per_seed.csv) and the [run summary](https://github.com/yen-gif/ViGoEmotions-ATI-G07/blob/main/extensions/metadata/ViGoEmotions_3Seeds_Results/summary.json).
+
+Both original ZIP files are included for scripts that read the archives directly.
+
 ## Verify the results on CPU
 
-From the extracted **code** directory, using Python 3.12:
+Use Python 3.12. To start from GitHub, clone the repository and enter its root directory. If you already have the submission folder, open `code/` and skip the clone step.
+
+```sh
+git clone https://github.com/yen-gif/ViGoEmotions-ATI-G07.git
+cd ViGoEmotions-ATI-G07
+```
+
+On macOS or Linux, run the following commands from the directory containing `requirements.txt`.
 
 ```sh
 python3 -m venv .venv
