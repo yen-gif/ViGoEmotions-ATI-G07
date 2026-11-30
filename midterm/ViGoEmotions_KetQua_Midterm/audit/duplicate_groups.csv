@@ -1,0 +1,4 @@
+kind,sample_ids,splits,rows,cross_split,conflicting_labels
+exact,1698|red000094,train|test,2,True,False
+nfc_whitespace,1698|red000094,train|test,2,True,False
+nfc_whitespace,17472|17467,train|train,2,False,False

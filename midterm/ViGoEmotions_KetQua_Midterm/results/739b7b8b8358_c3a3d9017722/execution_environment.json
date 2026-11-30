@@ -1,0 +1,23 @@
+{
+  "python": "3.13.16 (main, Oct  1 2026, 15:40:24) [GCC 13.3.0]",
+  "platform": "Linux-6.6.159+-x86_64-with-glibc2.39",
+  "processor": "x86_64",
+  "cpu_count": 2,
+  "packages": {
+    "numpy": "2.4.6",
+    "pandas": "2.2.3",
+    "scikit-learn": "1.6.1",
+    "scipy": "1.16.3",
+    "matplotlib": "3.10.0",
+    "torch": "2.11.0+cu130",
+    "transformers": "5.22.0",
+    "py-vncorenlp": "0.1.4",
+    "huggingface-hub": "1.33.0"
+  },
+  "seed": 42,
+  "torch_device": "cuda",
+  "cuda_available": true,
+  "gpu_name": "Tesla T4",
+  "cuda_runtime": "13.0",
+  "cpu_threads": 2
+}

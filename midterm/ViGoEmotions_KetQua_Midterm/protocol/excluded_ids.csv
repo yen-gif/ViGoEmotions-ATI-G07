@@ -1,0 +1,3 @@
+id,source_split,reason
+1698,train,duplicate_text_after_nfc_whitespace
+17472,train,duplicate_text_after_nfc_whitespace

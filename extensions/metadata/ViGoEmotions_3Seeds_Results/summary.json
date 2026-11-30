@@ -1,0 +1,15 @@
+{
+  "seeds": [
+    42,
+    43,
+    44
+  ],
+  "n": 3,
+  "mean_test_macro_f1": 0.6203359686737401,
+  "sample_sd_test_macro_f1": 0.004999756179569587,
+  "sample_sd_pp": 0.49997561795695866,
+  "mean_delta_vs_paper_pp": 0.5335968673740088,
+  "count_above_paper": 2,
+  "new_seeds_mean_test_macro_f1": 0.6182463738702308,
+  "note": "Same split; seed 42 was also used to select the recipe. Seeds 43 and 44 repeat that recipe."
+}

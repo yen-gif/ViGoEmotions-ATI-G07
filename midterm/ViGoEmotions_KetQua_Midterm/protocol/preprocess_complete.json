@@ -1,0 +1,40 @@
+{
+  "status": "completed",
+  "data_fingerprint": "739b7b8b8358ff4d1c003470e8bc5715bc2d59ac255708d4f1746ce0a6aa9187",
+  "prepared_sha256": {
+    "train": "a2ad783b6eb449a94d2e1a8ca6156bc7979b210b77baf03ccc7f1ba218134b6f",
+    "val": "d7145978cb826d1a64ec6abfd98a9ccf6effa3a50323b3793ccfec244d64991c",
+    "test": "87042152b9731245b0e7770cbc7cee03b4f11ae6bcea34cb51aac5a43e70a299"
+  },
+  "normalization": "NFC and whitespace only",
+  "label_order": [
+    "amusement",
+    "excitement",
+    "joy",
+    "love",
+    "desire",
+    "optimism",
+    "caring",
+    "pride",
+    "admiration",
+    "gratitude",
+    "relief",
+    "approval",
+    "realization",
+    "surprise",
+    "curiosity",
+    "confusion",
+    "fear",
+    "nervousness",
+    "remorse",
+    "embarrassment",
+    "disappointment",
+    "sadness",
+    "grief",
+    "disgust",
+    "anger",
+    "annoyance",
+    "disapproval",
+    "neutral"
+  ]
+}

@@ -1,0 +1,82 @@
+{
+  "seeds": [
+    42,
+    43,
+    44
+  ],
+  "reference_seed": 42,
+  "reference_experiment": {
+    "config": {
+      "model": "uitnlp/visobert",
+      "seed": 42,
+      "epochs": 12,
+      "lr": 5e-05,
+      "optimizer": "AdamW",
+      "weight_decay": 0.01,
+      "warmup": "first epoch; then linear decay",
+      "dropout": 0.2,
+      "max_length": 128,
+      "batch_size": 16,
+      "accumulation": 2,
+      "clip_grad_norm": 1.0,
+      "tokenization": "checkpoint tokenizer; NFC and whitespace normalization; retain emoji and informal spelling",
+      "run_order": [
+        "bce",
+        "class_balanced",
+        "paper_weighted"
+      ],
+      "conditions": "standard BCE, effective-number class-balanced binary cross entropy with positive/negative weights normalized by expected training loss weight per label, paper-inspired positive-weighted BCE",
+      "beta": 0.9999,
+      "selection": "best validation Macro-F1 at 0.5 per training condition. Earlier epoch on tie.",
+      "primary_rq3": "difference in tail Macro-F1 of class_balanced vs bce, fixed 0.5. Repeat this contrast under validation-selected per-label thresholds as secondary.",
+      "benchmark_candidate": "best validation Macro-F1 over the three training conditions and three stated decoding strategies, ties by run_order then fixed/global/per_label; freeze all choices before test.",
+      "notes": "Train only after RQ1 is complete and audited. No further training decisions use test scores or examples. Paper number is an external reference, not a paired experimental control."
+    },
+    "revision": "196a62afad9cbe4f52a54aabad828b13f0eec59a",
+    "source_sha": "f1df5226b7cff337f4ebbf10340ed83a38594e0b4f87b1740cee50d7583627f9",
+    "data": "739b7b8b8358ff4d1c003470e8bc5715bc2d59ac255708d4f1746ce0a6aa9187",
+    "labels": [
+      "amusement",
+      "excitement",
+      "joy",
+      "love",
+      "desire",
+      "optimism",
+      "caring",
+      "pride",
+      "admiration",
+      "gratitude",
+      "relief",
+      "approval",
+      "realization",
+      "surprise",
+      "curiosity",
+      "confusion",
+      "fear",
+      "nervousness",
+      "remorse",
+      "embarrassment",
+      "disappointment",
+      "sadness",
+      "grief",
+      "disgust",
+      "anger",
+      "annoyance",
+      "disapproval",
+      "neutral"
+    ]
+  },
+  "loss": "paper_weighted",
+  "decoder": "per_label",
+  "threshold_search": "same validation grid and tie rule as notebook 04",
+  "checkpoint_rule": "best validation Macro-F1 at 0.5 per training condition. Earlier epoch on tie.",
+  "data_sha256": {
+    "train": "a2ad783b6eb449a94d2e1a8ca6156bc7979b210b77baf03ccc7f1ba218134b6f",
+    "val": "d7145978cb826d1a64ec6abfd98a9ccf6effa3a50323b3793ccfec244d64991c",
+    "test": "87042152b9731245b0e7770cbc7cee03b4f11ae6bcea34cb51aac5a43e70a299"
+  },
+  "ordering": "finish and freeze both new seeds on validation before evaluating either on test",
+  "comparison": "all three test scores, arithmetic mean, sample SD (ddof=1), count strictly above 0.615",
+  "evaluation_source_sha": "38a00cb3fe8ebbb5761bde39f185c6bb63d12cd3bae84ea6f819129d1b1b72e6",
+  "study_source_sha": "33c8ba08271953f415f2587b75826ed9cc37f9d86c116ce1f62b3dd5c32f4e36"
+}

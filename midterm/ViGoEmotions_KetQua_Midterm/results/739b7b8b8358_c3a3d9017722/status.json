@@ -1,0 +1,11 @@
+{
+  "midterm_models_complete": true,
+  "completed_models": [
+    "tfidf_lr",
+    "bilstm",
+    "phobert"
+  ],
+  "missing_models": [],
+  "test_evaluated": false,
+  "split_provenance_confirmed": false
+}

@@ -1,0 +1,62 @@
+{
+  "source_files": {
+    "train": {
+      "file_name": "train.csv",
+      "sha256": "9abcb2b7d9fadd9da043a3af43e8ee569f7099d87d20daf39a69e7e1a76c5624",
+      "n": 16531
+    },
+    "val": {
+      "file_name": "val.csv",
+      "sha256": "d3a473a65bf10d3d07423306a4324e94c9979d42d58f6a05cceb4cc1cc4fcab0",
+      "n": 2066
+    },
+    "test": {
+      "file_name": "test.csv",
+      "sha256": "620814a67ad5297cdcdac6369dbb223b4e95030b7b525d4466302f0288418e33",
+      "n": 2067
+    }
+  },
+  "total_samples": 20664,
+  "n_labels": 28,
+  "neutral_conflicts": {
+    "train": 251,
+    "val": 19,
+    "test": 36
+  },
+  "repeated_label_lists": [
+    {
+      "split": "test",
+      "sample_id": "you002641",
+      "csv_row": 1667,
+      "raw_labels": "[11, 8, 12, 9, 12]"
+    }
+  ],
+  "duplicates": [
+    {
+      "kind": "exact",
+      "sample_ids": "1698|red000094",
+      "splits": "train|test",
+      "rows": 2,
+      "cross_split": true,
+      "conflicting_labels": false
+    },
+    {
+      "kind": "nfc_whitespace",
+      "sample_ids": "1698|red000094",
+      "splits": "train|test",
+      "rows": 2,
+      "cross_split": true,
+      "conflicting_labels": false
+    },
+    {
+      "kind": "nfc_whitespace",
+      "sample_ids": "17472|17467",
+      "splits": "train|train",
+      "rows": 2,
+      "cross_split": false,
+      "conflicting_labels": false
+    }
+  ],
+  "original_split_algorithm": "Không có bằng chứng xác nhận thuật toán phân tầng trong các file được cung cấp.",
+  "audit_scope": "Kiểm tra ID, nội dung chính xác, NFC và khoảng trắng. Không bảo đảm phát hiện mọi diễn đạt gần nghĩa."
+}

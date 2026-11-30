@@ -1,0 +1,45 @@
+{
+  "selected_C": 4.0,
+  "selection_rule": "Max validation Macro-F1 at 0.5; ties prefer smaller C",
+  "n_parameters": 1054844,
+  "trainable_parameters": 1054844,
+  "vocabulary_size": 37672,
+  "training_seconds": 21.025739719,
+  "feature_fit_seconds": 2.486845410000001,
+  "classifier_fit_seconds": 18.538894309,
+  "selection_wall_seconds": 38.61142018700002,
+  "time_definition": "training_seconds = train TF-IDF fit_transform + selected classifier fit; validation and other candidates excluded",
+  "device": "CPU",
+  "class_weight": "balanced",
+  "model": "tfidf_lr",
+  "split": "validation",
+  "status": "completed",
+  "metrics": {
+    "macro_f1": 0.532274511612235,
+    "micro_f1": 0.5510041983433565,
+    "hamming_loss": 0.0684034020190845,
+    "lrap": 0.6886000092395603,
+    "lrap_excluded_zero_cardinality": 0,
+    "empty_prediction_rate": 0.04404646660212972
+  },
+  "data_fingerprint": "739b7b8b8358ff4d1c003470e8bc5715bc2d59ac255708d4f1746ce0a6aa9187",
+  "environment": {
+    "python": "3.13.16 (main, Oct  1 2026, 15:40:24) [GCC 13.3.0]",
+    "platform": "Linux-6.6.159+-x86_64-with-glibc2.39",
+    "processor": "x86_64",
+    "cpu_count": 2,
+    "packages": {
+      "numpy": "2.4.6",
+      "pandas": "2.2.3",
+      "scikit-learn": "1.6.1",
+      "scipy": "1.16.3",
+      "matplotlib": "3.10.0",
+      "torch": "2.11.0+cu130",
+      "transformers": "5.22.0",
+      "py-vncorenlp": "0.1.4",
+      "huggingface-hub": "1.33.0"
+    },
+    "seed": 42
+  },
+  "created_utc": "2026-11-05T05:23:50.129206+00:00"
+}

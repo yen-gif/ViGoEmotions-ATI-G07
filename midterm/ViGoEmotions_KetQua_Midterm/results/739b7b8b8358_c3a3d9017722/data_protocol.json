@@ -1,0 +1,48 @@
+{
+  "seed": 42,
+  "split_mode": "provided_clean",
+  "split_note": "Giữ split được cung cấp sau loại trùng; không khẳng định thuật toán gốc đã phân tầng multi-label.",
+  "output_dimension": 28,
+  "neutral_policy": "Giữ nhãn nguồn, kể cả neutral đi cùng cảm xúc khác; không ép độc quyền hoặc top-1.",
+  "duplicate_policy": "NFC + collapse whitespace; keep test > val > train; then lexicographically smallest id",
+  "label_policy": "Sorted unique integer IDs; repeated label contributes once",
+  "text_policy": "Unicode NFC + collapse whitespace; preserve case, accents, emoji, punctuation and teencode",
+  "tier_rule": {
+    "head_min": 1500,
+    "mid_min": 800,
+    "tail": "<800"
+  },
+  "style_rules": {
+    "short_max_whitespace_tokens": 10,
+    "emoji_heavy_min_count": 2
+  },
+  "test_use": "Structural audit only; no model selection, threshold tuning or error-driven design on test",
+  "counts": {
+    "train": 16529,
+    "val": 2066,
+    "test": 2067
+  },
+  "source_files": {
+    "train": {
+      "file_name": "train.csv",
+      "sha256": "9abcb2b7d9fadd9da043a3af43e8ee569f7099d87d20daf39a69e7e1a76c5624",
+      "n": 16531
+    },
+    "val": {
+      "file_name": "val.csv",
+      "sha256": "d3a473a65bf10d3d07423306a4324e94c9979d42d58f6a05cceb4cc1cc4fcab0",
+      "n": 2066
+    },
+    "test": {
+      "file_name": "test.csv",
+      "sha256": "620814a67ad5297cdcdac6369dbb223b4e95030b7b525d4466302f0288418e33",
+      "n": 2067
+    }
+  },
+  "data_fingerprint": "739b7b8b8358ff4d1c003470e8bc5715bc2d59ac255708d4f1746ce0a6aa9187",
+  "prepared_sha256": {
+    "train": "a2ad783b6eb449a94d2e1a8ca6156bc7979b210b77baf03ccc7f1ba218134b6f",
+    "val": "d7145978cb826d1a64ec6abfd98a9ccf6effa3a50323b3793ccfec244d64991c",
+    "test": "87042152b9731245b0e7770cbc7cee03b4f11ae6bcea34cb51aac5a43e70a299"
+  }
+}

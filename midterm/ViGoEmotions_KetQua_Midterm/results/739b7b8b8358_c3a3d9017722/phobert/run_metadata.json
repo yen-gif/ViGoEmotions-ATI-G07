@@ -1,0 +1,82 @@
+{
+  "checkpoint": "vinai/phobert-base-v2",
+  "resolved_revision": "86cd7fd4c148980922ac11a2cf5e257f2ba639e1",
+  "segmentation": {
+    "resource_sha256": {
+      "VnCoreNLP-1.2.jar": "9e2811cdbc2ddfc71d04be5dc36e185c88dcd1ad4d5d69e4ff2e1369dccf7793",
+      "models/dep/vi-dep.xz": "266e4a3a55d5edd1607d5f036c2f95b70c0a6c80f58b57fd9962677a6ef331b7",
+      "models/ner/vi-500brownclusters.xz": "d30f9cfdf0af193a69e185d1acda0306a9fbe1321f8a700f7c66557a90f92b8c",
+      "models/ner/vi-ner.xz": "f04c5e752d7f99a6313b758fc2607a2c3906e58b1d60a37eb0192aead73d61f7",
+      "models/ner/vi-pretrainedembeddings.xz": "00d3d034f1b23a8bfe5168195741fde845808c212e6dfcd4c94bead1665eb0fc",
+      "models/postagger/vi-tagger": "a95608a5982db89c11353b451154ec396eccc0ff1f5b22874935ecdf4e0ace01",
+      "models/wordsegmenter/vi-vocab": "0a47c5b55bbce163029d37730a67b9479740388695c29c106c112b815613eaa5",
+      "models/wordsegmenter/wordsegmenter.rdr": "9e62f96bd93e37a24f364238e8d8ae986fa5dad6dbc9f4eae622ab3651b7fa06"
+    },
+    "segmentation_signature": "6b44d74faf5bf880acaff2781f6f636e4495801f57a1a7f7c64679d07d0d5e24",
+    "package_version": "0.1.4"
+  },
+  "preprocessing_and_download_seconds": 37.835031691999916,
+  "train_truncation_rate": 0.0022989896545465545,
+  "val_truncation_rate": 0.001452081316553727,
+  "tokenization": "VnCoreNLP word segmentation then PhoBERT BPE; no emoji replacement; record segmenter transformations",
+  "selected_epoch": 6,
+  "epochs_executed": 6,
+  "n_parameters": 135019804,
+  "trainable_parameters": 135019804,
+  "training_seconds": 758.6155240699999,
+  "training_and_validation_seconds": 834.4510690999999,
+  "device": "cuda",
+  "pos_weight": null,
+  "selection_rule": "Max validation Macro-F1 at 0.5; ties keep earlier epoch",
+  "time_definition": "Sum of completed epoch training loops incl. data loading, forward/backward/optimizer; validation/checkpoint time excluded",
+  "training_config": {
+    "checkpoint": "vinai/phobert-base-v2",
+    "requested_revision": "main",
+    "max_length": 128,
+    "epochs": 6,
+    "batch_size": 16,
+    "learning_rate": 2e-05,
+    "weight_decay": 0.01,
+    "patience": 2,
+    "grad_accumulation": 2,
+    "weighted_bce": false,
+    "dropout": 0.1
+  },
+  "best_checkpoint_sha256": "ecc6baceee6e4a651b762d0a2f0fb1fef38cf904527318df0792674423993edc",
+  "model": "phobert",
+  "split": "validation",
+  "status": "completed",
+  "metrics": {
+    "macro_f1": 0.29150249940311823,
+    "micro_f1": 0.3951643369852663,
+    "hamming_loss": 0.05535195685244088,
+    "lrap": 0.689438407982017,
+    "lrap_excluded_zero_cardinality": 0,
+    "empty_prediction_rate": 0.40658276863504356
+  },
+  "data_fingerprint": "739b7b8b8358ff4d1c003470e8bc5715bc2d59ac255708d4f1746ce0a6aa9187",
+  "environment": {
+    "python": "3.13.16 (main, Oct  1 2026, 15:40:24) [GCC 13.3.0]",
+    "platform": "Linux-6.6.159+-x86_64-with-glibc2.39",
+    "processor": "x86_64",
+    "cpu_count": 2,
+    "packages": {
+      "numpy": "2.4.6",
+      "pandas": "2.2.3",
+      "scikit-learn": "1.6.1",
+      "scipy": "1.16.3",
+      "matplotlib": "3.10.0",
+      "torch": "2.11.0+cu130",
+      "transformers": "5.22.0",
+      "py-vncorenlp": "0.1.4",
+      "huggingface-hub": "1.33.0"
+    },
+    "seed": 42,
+    "torch_device": "cuda",
+    "cuda_available": true,
+    "gpu_name": "Tesla T4",
+    "cuda_runtime": "13.0",
+    "cpu_threads": 2
+  },
+  "created_utc": "2026-11-05T05:43:22.569831+00:00"
+}

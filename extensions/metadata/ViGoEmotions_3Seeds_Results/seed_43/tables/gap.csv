@@ -1,0 +1,4 @@
+condition,strategy,validation_minus_test_macro_f1,validation_minus_test_micro_f1
+paper_weighted,fixed,0.009770309589248072,0.0010148327665918666
+paper_weighted,global,0.009770309589248072,0.0010148327665918666
+paper_weighted,per_label,0.02554578771285798,0.014574254060038871
