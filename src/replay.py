@@ -1,7 +1,7 @@
 """Reproduce CPU training, or verify released predictions directly."""
 import sys,os,json
 from pathlib import Path
-import zipfile,shutil
+import shutil
 import numpy as np,pandas as pd
 from sklearn.metrics import f1_score,hamming_loss
 from restore_inputs import restore,read
@@ -51,7 +51,7 @@ def reproduce(code,raw,work):
     from report_figures import main as figures
     from threadpoolctl import threadpool_limits
     root=work/'project'
-    with zipfile.ZipFile(code/'midterm/ViGoEmotions_KetQua_Midterm.zip') as a:a.extractall(root/'outputs')
+    shutil.copytree(code/'midterm/ViGoEmotions_KetQua_Midterm', root/'outputs', dirs_exist_ok=True)
     restore(root,raw);gradient_check();res=work/'results'
     with threadpool_limits(limits=1):
         check_midterm(root,res/'tables')

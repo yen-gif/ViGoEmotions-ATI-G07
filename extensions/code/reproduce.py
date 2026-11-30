@@ -18,7 +18,7 @@ def main():
     shutil.copytree(base/'metadata/outputs',root/'outputs',dirs_exist_ok=True)
     restore(root,a.raw_dir)
     def run(script,*args):subprocess.run([sys.executable,str(code/script),*map(str,args)],check=True)
-    run('graph_study.py',root,base/'metadata/ViGoEmotions_3Seeds_Results.zip',a.output/'graph')
+    run('graph_study.py',root,base/'metadata/ViGoEmotions_3Seeds_Results',a.output/'graph')
     run('validation_review.py',a.output/'graph/predictions/target_ensemble_validation.npz',a.output/'graph')
     run('joint_cpu.py',root,a.output/'joint')
     run('noise.py',root,a.bilstm,base/'results/prior/rq1',a.output/'rq4')

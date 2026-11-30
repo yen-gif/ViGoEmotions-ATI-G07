@@ -1,8 +1,6 @@
 """Export archived probabilities and decisions to text-free, per-sample CSV files."""
 import csv
-import io
 import json
-import zipfile
 from pathlib import Path
 import numpy as np
 
@@ -34,14 +32,12 @@ def main(code):
     (dest / 'label_order.json').write_text(json.dumps(labels, indent=2) + '\n')
     write_csv(results / 'cpu_refit' / 'refit_validation.npz', dest / 'linear_refit_validation.csv')
     write_csv(results / 'linear_control' / 'test.npz', dest / 'linear_control_test.csv')
-    with zipfile.ZipFile(code / 'midterm' / 'ViGoEmotions_KetQua_Midterm.zip') as archive:
-        members = [n for n in archive.namelist() if n.endswith('/validation_probabilities.npz')]
-        for member in members:
-            model = Path(member).parent.name
-            source = io.BytesIO(archive.read(member))
-            if model == 'bilstm':
-                source = io.BytesIO(archive.read(str(Path(member).parents[1] / 'rq1_validation_predictions.npz')))
-            write_csv(source, dest / f'midterm_{model}_validation.csv')
+    midterm = code / 'midterm' / 'ViGoEmotions_KetQua_Midterm'
+    for source in sorted(midterm.rglob('validation_probabilities.npz')):
+        model = source.parent.name
+        if model == 'bilstm':
+            source = source.parents[1] / 'rq1_validation_predictions.npz'
+        write_csv(source, dest / f'midterm_{model}_validation.csv')
 
 
 if __name__ == '__main__':

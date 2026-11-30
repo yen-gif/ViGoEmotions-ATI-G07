@@ -21,7 +21,7 @@ This directory contains the runnable source, recorded configurations, split IDs,
 - [Midterm results (80 files)](https://github.com/yen-gif/ViGoEmotions-ATI-G07/tree/main/midterm/ViGoEmotions_KetQua_Midterm) include the data audit, exploratory analysis, split protocol and validation results.
 - [ViSoBERT three-seed results (32 files)](https://github.com/yen-gif/ViGoEmotions-ATI-G07/tree/main/extensions/metadata/ViGoEmotions_3Seeds_Results) include the [per-seed comparison](https://github.com/yen-gif/ViGoEmotions-ATI-G07/blob/main/extensions/metadata/ViGoEmotions_3Seeds_Results/per_seed.csv) and the [run summary](https://github.com/yen-gif/ViGoEmotions-ATI-G07/blob/main/extensions/metadata/ViGoEmotions_3Seeds_Results/summary.json).
 
-Both original ZIP files are included for scripts that read the archives directly.
+The replay and analysis scripts read the extracted result folders directly.
 
 ## Verify the results on CPU
 
@@ -64,7 +64,7 @@ Open the notebooks from notebooks/, or set VIGO_CODE_DIR to the absolute path of
 
 | Notebook or script | Report output | Evidence |
 |---|---|---|
-| 01_ViGoEmotions_TienXuLy_EDA.ipynb and src/preprocess.py | Section 3, Tables 2–3, Figure 1 | Split sizes, 28-label order, label frequencies, cardinality, text lengths, duplicates and train-only co-occurrence. Archived outputs under audit/, eda/ and protocol/ inside midterm/ViGoEmotions_KetQua_Midterm.zip. |
+| 01_ViGoEmotions_TienXuLy_EDA.ipynb and src/preprocess.py | Section 3, Tables 2–3, Figure 1 | Split sizes, 28-label order, label frequencies, cardinality, text lengths, duplicates and train-only co-occurrence. Archived outputs under audit/, eda/ and protocol/ inside midterm/ViGoEmotions_KetQua_Midterm/. |
 | 02b_Midterm_Validation_Replay_Executed.ipynb and src/train_evaluate.py | Tables 4, 6–7 and baseline recap | Recomputed validation results from three model probability files. Original hyperparameters, training times, LRAP, per-label F1 and style breakdowns are in the midterm archive. |
 | 03_RQ1_RQ3_CPU_Executed.ipynb and src/replay.py | Table 5, Tables 8–12, Figures 2–5, Section 6 | Decoding protocol, RQ1 comparisons, rare-label loss contrast, bootstrap and the review of 20 missed and 20 extra labels. See results/rq1/ and results/rq3_cpu/. |
 | 04_Extension_Results_Executed.ipynb and src/extension_summary.py | Tables 13–14 and Section 5.7 | Seed-level graph and independent results, paired text corruption, GPU loss-arm comparisons and the external benchmark. See extensions/results/graph/, joint/, rq4/ and visobert_seed42/. |
@@ -76,5 +76,5 @@ Table 1 describes the research design. The contributions table records the divis
 
 - results/predictions/ contains per-sample probability and decision vectors. The RQ1 validation and test CSVs include sample ID, true labels, probabilities, three binary predictions and true cardinality. The corresponding .npz archives retain exact thresholds, label order and provenance.
 - results/rq1/tables/ contains per-label F1, frequency tiers, true-cardinality groups, validation–test gaps, paired intervals, reviewed errors, and co-occurring/confused pairs. results/rq3_cpu/ uses the same split and matched training budget.
-- extensions/metadata/ViGoEmotions_3Seeds_Results.zip contains the original seed probabilities, configuration and available environment and timing records. extensions/results/graph/ separates the ordinary F1-selected decoder from an ensemble selected against a published comparison target. The 90 entries use one ensemble and one operating rule.
+- extensions/metadata/ViGoEmotions_3Seeds_Results/ contains the original seed probabilities, configuration and available environment and timing records. extensions/results/graph/ separates the ordinary F1-selected decoder from an ensemble selected against a published comparison target. The 90 entries use one ensemble and one operating rule.
 - results/environment.md distinguishes original training, CPU recovery and later GPU runs. Hardware-dependent durations are recorded measurements. Published scores are external aggregates. Extension comparisons on the reused test set are descriptive.

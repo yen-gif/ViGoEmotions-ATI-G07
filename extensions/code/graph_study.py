@@ -1,5 +1,5 @@
 """RQ2 and RQ5 with a train-only label graph plus a separate benchmark candidate."""
-import io,json,sys,zipfile,platform,time
+import json,sys,zipfile,platform,time
 from pathlib import Path
 import numpy as np
 import pandas as pd
@@ -26,8 +26,8 @@ def read_frame(root,split,protocol):
     for i,labels in enumerate(df.labels): y[i,json.loads(labels)]=1
     return df,y
 
-def saved(z,seed,split,frame,y,names):
-    with np.load(io.BytesIO(z.read(f'seed_{seed}/predictions/paper_weighted_{split}.npz'))) as a:
+def saved(directory,seed,split,frame,y,names):
+    with (directory / f'seed_{seed}/predictions/paper_weighted_{split}.npz').open('rb') as stream, np.load(stream) as a:
         np.testing.assert_array_equal(a['sample_id'],frame.sample_id)
         np.testing.assert_array_equal(a['y_true'],y)
         np.testing.assert_array_equal(a['label_names'],names)
@@ -69,7 +69,7 @@ def main(root,original,out):
         strength_selection='highest mean validation per-label tuned macro F1 across seeds, smaller strength on tie',
         benchmark='average seed probabilities, lexical blend in probability space, graph strength zero or selected; thresholds maximize minimum validation margin vs published label precision, recall and F1',
         pool_selection='maximize number of 90 cells meeting +5pp on validation, then worst margin, then macro F1. Prefer simpler first in tie.',
-        lexical_weights=LEXICAL_WEIGHTS,source=sha(Path(__file__)),archive=sha(original),prepared=protocol['prepared_sha256'],sklearn=sklearn.__version__,numpy=np.__version__,python=platform.python_version())
+        lexical_weights=LEXICAL_WEIGHTS,source=sha(Path(__file__)),inputs=({str(p.relative_to(original)): sha(p) for p in sorted(original.glob('seed_*/predictions/paper_weighted_*.npz'))} if original.is_dir() else sha(original)),prepared=protocol['prepared_sha256'],sklearn=sklearn.__version__,numpy=np.__version__,python=platform.python_version())
     freeze(out/'design.json',json.loads(json.dumps(design)))
     train,yt=read_frame(root,'train',protocol)
     val,yv=read_frame(root,'val',protocol)
@@ -81,8 +81,8 @@ def main(root,original,out):
     model=OneVsRestClassifier(LogisticRegression(C=4,class_weight='balanced',solver='liblinear',random_state=42,max_iter=300))
     model.fit(vectorizer.fit_transform(train.text),yt)
     pvlex=model.predict_proba(vectorizer.transform(val.text))
-    z=zipfile.ZipFile(original)
-    vs={s:saved(z,s,'validation',val,yv,names) for s in SEEDS}
+    directory = original if original.is_dir() else zipfile.Path(original)
+    vs={s:saved(directory,s,'validation',val,yv,names) for s in SEEDS}
     centers={s:vs[s][0].mean(0) for s in SEEDS}
     trials=[]; locks={}
     for strength in STRENGTHS:
@@ -110,7 +110,7 @@ def main(root,original,out):
         validation_candidates=[dict(count=r[0],min_margin=r[1],macro_margin=r[2],lex=weight,strength=a) for r,weight,a,*_ in options],
         graph_sha=sha(out/'train_graph.csv'),design_sha=sha(out/'design.json')))
     test,y=read_frame(root,'test',protocol)
-    xs={s:saved(z,s,'test',test,y,names) for s in SEEDS}
+    xs={s:saved(directory,s,'test',test,y,names) for s in SEEDS}
     rows={}; audit=[]
     def record(split,model_name,mat):
         for i,label in enumerate(refdf.index):
