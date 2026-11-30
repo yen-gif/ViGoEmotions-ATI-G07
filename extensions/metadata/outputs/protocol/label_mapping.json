@@ -1,0 +1,146 @@
+{
+  "source": "https://huggingface.co/datasets/uitnlp/vigoemotions",
+  "verified_on": "2026-11-04",
+  "labels": [
+    {
+      "id": 0,
+      "label": "amusement",
+      "meaning_vi": "Thích thú"
+    },
+    {
+      "id": 1,
+      "label": "excitement",
+      "meaning_vi": "Hào hứng"
+    },
+    {
+      "id": 2,
+      "label": "joy",
+      "meaning_vi": "Niềm vui"
+    },
+    {
+      "id": 3,
+      "label": "love",
+      "meaning_vi": "Yêu thương"
+    },
+    {
+      "id": 4,
+      "label": "desire",
+      "meaning_vi": "Mong muốn"
+    },
+    {
+      "id": 5,
+      "label": "optimism",
+      "meaning_vi": "Lạc quan"
+    },
+    {
+      "id": 6,
+      "label": "caring",
+      "meaning_vi": "Quan tâm"
+    },
+    {
+      "id": 7,
+      "label": "pride",
+      "meaning_vi": "Tự hào"
+    },
+    {
+      "id": 8,
+      "label": "admiration",
+      "meaning_vi": "Ngưỡng mộ"
+    },
+    {
+      "id": 9,
+      "label": "gratitude",
+      "meaning_vi": "Biết ơn"
+    },
+    {
+      "id": 10,
+      "label": "relief",
+      "meaning_vi": "Nhẹ nhõm"
+    },
+    {
+      "id": 11,
+      "label": "approval",
+      "meaning_vi": "Đồng tình"
+    },
+    {
+      "id": 12,
+      "label": "realization",
+      "meaning_vi": "Nhận ra"
+    },
+    {
+      "id": 13,
+      "label": "surprise",
+      "meaning_vi": "Ngạc nhiên"
+    },
+    {
+      "id": 14,
+      "label": "curiosity",
+      "meaning_vi": "Tò mò"
+    },
+    {
+      "id": 15,
+      "label": "confusion",
+      "meaning_vi": "Bối rối"
+    },
+    {
+      "id": 16,
+      "label": "fear",
+      "meaning_vi": "Sợ hãi"
+    },
+    {
+      "id": 17,
+      "label": "nervousness",
+      "meaning_vi": "Lo lắng"
+    },
+    {
+      "id": 18,
+      "label": "remorse",
+      "meaning_vi": "Hối hận"
+    },
+    {
+      "id": 19,
+      "label": "embarrassment",
+      "meaning_vi": "Xấu hổ"
+    },
+    {
+      "id": 20,
+      "label": "disappointment",
+      "meaning_vi": "Thất vọng"
+    },
+    {
+      "id": 21,
+      "label": "sadness",
+      "meaning_vi": "Buồn bã"
+    },
+    {
+      "id": 22,
+      "label": "grief",
+      "meaning_vi": "Đau buồn"
+    },
+    {
+      "id": 23,
+      "label": "disgust",
+      "meaning_vi": "Ghê tởm"
+    },
+    {
+      "id": 24,
+      "label": "anger",
+      "meaning_vi": "Tức giận"
+    },
+    {
+      "id": 25,
+      "label": "annoyance",
+      "meaning_vi": "Khó chịu"
+    },
+    {
+      "id": 26,
+      "label": "disapproval",
+      "meaning_vi": "Phản đối"
+    },
+    {
+      "id": 27,
+      "label": "neutral",
+      "meaning_vi": "Trung tính"
+    }
+  ]
+}

@@ -1,0 +1,17 @@
+{
+  "source": "9c1978a4f09ad3fb899159b4cf9396153c68a4fbc0189e1c2caeb309a3503738",
+  "data": {
+    "train": "a2ad783b6eb449a94d2e1a8ca6156bc7979b210b77baf03ccc7f1ba218134b6f",
+    "val": "d7145978cb826d1a64ec6abfd98a9ccf6effa3a50323b3793ccfec244d64991c",
+    "test": "87042152b9731245b0e7770cbc7cee03b4f11ae6bcea34cb51aac5a43e70a299"
+  },
+  "seeds": [
+    42,
+    43,
+    44
+  ],
+  "train_only": "word/bigram TF-IDF, SVD (192), normalized features x 8, train graph",
+  "neural": "weighted BCE, Adam lr 0.004, 16 epochs, batch 128; checkpoint validation Macro-F1 fixed .5, earlier on tie",
+  "chain": "train gold preceding labels; infer preceding binary predictions at .5; order descending train support then ID, one paired comparison",
+  "rq5": "paired trainable graph+attention vs independent linear head, same text features; three seeds x fixed/global/per-label"
+}

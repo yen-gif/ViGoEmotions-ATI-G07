@@ -1,0 +1,32 @@
+{
+  "seeds": [
+    42,
+    43,
+    44
+  ],
+  "graph": "top five positive Pearson train neighbors per target, normalize each column; add centered probability message to logits",
+  "strengths": [
+    0.25,
+    0.5,
+    1.0,
+    2.0
+  ],
+  "strength_selection": "highest mean validation per-label tuned macro F1 across seeds, smaller strength on tie",
+  "benchmark": "average seed probabilities, lexical blend in probability space, graph strength zero or selected; thresholds maximize minimum validation margin vs published label precision, recall and F1",
+  "pool_selection": "maximize number of 90 cells meeting +5pp on validation, then worst margin, then macro F1. Prefer simpler first in tie.",
+  "lexical_weights": [
+    0.0,
+    0.15,
+    0.3
+  ],
+  "source": "03ad3e4ecff1e8853ad9531c3189821543bbfc743b6191aea7ed4fc6d5786702",
+  "archive": "3083ec56af36001cdb3d987f1c90c09e0169f498fe2cb0ed28173441c4e426f0",
+  "prepared": {
+    "train": "a2ad783b6eb449a94d2e1a8ca6156bc7979b210b77baf03ccc7f1ba218134b6f",
+    "val": "d7145978cb826d1a64ec6abfd98a9ccf6effa3a50323b3793ccfec244d64991c",
+    "test": "87042152b9731245b0e7770cbc7cee03b4f11ae6bcea34cb51aac5a43e70a299"
+  },
+  "sklearn": "1.8.0",
+  "numpy": "2.3.5",
+  "python": "3.12.14"
+}

@@ -1,0 +1,11 @@
+- seed: 42
+- device: CPU
+- python: 3.12.14
+- numpy: 2.3.5
+- scipy: 1.17.0
+- sklearn: 1.8.0
+- pandas: 2.2.3
+- platform: Linux-6.18.57-x86_64-with-glibc2.41
+- test_inference_seconds: 0.7184664569999768
+- trainable_parameters: 927388
+- train_seconds: 163.84060522900018

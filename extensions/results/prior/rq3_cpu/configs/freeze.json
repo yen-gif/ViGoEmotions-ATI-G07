@@ -1,0 +1,52 @@
+{
+  "protocol": {
+    "status": "fixed before training the class-balanced CPU condition",
+    "seed": 42,
+    "beta": 0.9999,
+    "backbone": "same recovery BiLSTM as RQ1",
+    "comparison": "standard BCE vs positive/negative effective-number binary cross-entropy, per-label normalization to mean training weight 1",
+    "primary": "tail Macro-F1 at threshold 0.5",
+    "secondary": "28-label Macro-F1 and validation-tuned decoding; report all three strategies",
+    "test_rule": "reuse saved RQ1 scores for BCE; one test inference for class-balanced after validation checkpoint, rules and thresholds are fixed",
+    "scope": "independent CPU extension using available compute; separate from planned ViSoBERT study",
+    "selection": "same seed, examples, vocabulary, schedule, initialized weights, batch order, dropout, optimizer, epoch budget and validation checkpoint rule as RQ1"
+  },
+  "rq1_freeze_sha": "982b77cccf2b61fa310dc62065d1e0acec910002a4b09006c03739cada9ebd74",
+  "thresholds": {
+    "fixed": 0.5,
+    "global": 0.7,
+    "per_label": [
+      0.65,
+      0.75,
+      0.75,
+      0.85,
+      0.75,
+      0.8,
+      0.8,
+      0.9,
+      0.7,
+      0.9,
+      0.9,
+      0.65,
+      0.55,
+      0.65,
+      0.85,
+      0.6,
+      0.8,
+      0.8,
+      0.75,
+      0.85,
+      0.5,
+      0.65,
+      0.9,
+      0.7,
+      0.6,
+      0.65,
+      0.7,
+      0.35
+    ]
+  },
+  "source_checkpoint_sha": "cd0ecc2dcd0e93c9bfaf16ce53d6b9b051eaa9e0c8b9c2bbc4a0e45511061335",
+  "history_sha": "370a552f7f2daaeebfa7924330e5f0bbd1669e098e364c1523a288bc7263e0ab",
+  "validation_sha": "6f5be7a69b21cbb86adf8b894ea9b2ab994e34308a5f39de2403982c3521c32e"
+}

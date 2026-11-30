@@ -1,0 +1,65 @@
+sample_id,actual_labels,predicted_labels,missed,added
+17278,"optimism, caring, gratitude, approval","optimism, caring, realization","gratitude, approval",realization
+17060,"joy, love, optimism, caring, gratitude","love, optimism, caring, gratitude",joy,
+12474,"love, caring, nervousness, sadness","optimism, realization, sadness","love, caring, nervousness","optimism, realization"
+3249,"desire, optimism, caring, pride",optimism,"desire, caring, pride",
+tik014989,"joy, optimism, caring, pride","optimism, sadness","joy, caring, pride",sadness
+tik014353,"nervousness, embarrassment, disappointment, sadness","nervousness, embarrassment, sadness",disappointment,
+you004215,"amusement, excitement, joy, love","amusement, excitement, joy, relief",love,relief
+2491,"joy, pride, admiration, approval",excitement,"joy, pride, admiration, approval",excitement
+2964,"joy, optimism, caring, sadness","optimism, realization, disappointment, sadness","joy, caring","realization, disappointment"
+16663,"joy, love, caring, admiration","excitement, admiration","joy, love, caring",excitement
+16041,"desire, optimism, caring, sadness","desire, optimism, caring",sadness,
+32486,"fear, nervousness, disappointment, annoyance","disgust, anger, annoyance, disapproval","fear, nervousness, disappointment","disgust, anger, disapproval"
+you001721,"optimism, caring, gratitude, relief","optimism, gratitude, relief, realization",caring,realization
+18212,"desire, caring, sadness, grief","desire, optimism, caring, sadness, grief",,optimism
+tik023782,"excitement, joy, love, pride","love, pride","excitement, joy",
+15547,"amusement, excitement, joy, admiration","annoyance, neutral","amusement, excitement, joy, admiration","annoyance, neutral"
+18169,"desire, caring, sadness, grief, anger","caring, sadness, grief","desire, anger",
+3096,"excitement, joy, love, desire","amusement, realization, disappointment, sadness","excitement, joy, love, desire","amusement, realization, disappointment, sadness"
+you002161,"gratitude, relief, remorse, sadness","realization, sadness, neutral","gratitude, relief, remorse","realization, neutral"
+16620,"joy, love, caring, gratitude","love, optimism, caring","joy, gratitude",optimism
+you002249,"optimism, admiration, gratitude, relief, realization","admiration, gratitude, approval, realization","optimism, relief",approval
+4464,"amusement, excitement, surprise, fear","surprise, neutral","amusement, excitement, fear",neutral
+you003109,"confusion, nervousness, remorse, disappointment, sadness","realization, nervousness, sadness","confusion, remorse, disappointment",realization
+tik013311,"confusion, nervousness, remorse, sadness","optimism, realization","confusion, nervousness, remorse, sadness","optimism, realization"
+you001972,"joy, love, gratitude, relief","gratitude, relief","joy, love",
+tik016784,"fear, nervousness, embarrassment, disgust","fear, nervousness, embarrassment, sadness",disgust,sadness
+2605,"joy, optimism, gratitude, realization","optimism, gratitude, relief, realization",joy,relief
+tik017356,"embarrassment, disappointment, sadness, disgust","embarrassment, sadness","disappointment, disgust",
+15225,"excitement, joy, admiration, relief","excitement, joy, relief",admiration,
+1984,"amusement, excitement, joy, desire","amusement, excitement, joy, love, desire",,love
+4358,"love, optimism, caring, realization","love, desire, optimism, caring",realization,desire
+tik012624,"fear, nervousness, remorse, sadness","fear, nervousness, sadness",remorse,
+30774,"joy, love, caring, admiration",,"joy, love, caring, admiration",
+you002031,"realization, nervousness, remorse, sadness","realization, nervousness, disappointment, sadness",remorse,disappointment
+2408,"amusement, excitement, anger, annoyance","anger, annoyance","amusement, excitement",
+6293,"love, desire, fear, nervousness","love, desire, fear, sadness",nervousness,sadness
+856,"amusement, joy, love, relief","amusement, joy, love, sadness",relief,sadness
+3823,"realization, surprise, disappointment, sadness, grief","disappointment, sadness, grief","realization, surprise",
+875,"amusement, excitement, joy, approval","amusement, excitement, joy",approval,
+5081,"amusement, surprise, disappointment, anger",surprise,"amusement, disappointment, anger",
+3618,"love, caring, nervousness, sadness",sadness,"love, caring, nervousness",
+2652,"excitement, joy, admiration, approval","amusement, excitement, joy, admiration, approval",,amusement
+18176,"optimism, caring, admiration, sadness","sadness, anger","optimism, caring, admiration",anger
+30745,"love, caring, fear, sadness","caring, sadness, grief","love, fear",grief
+3637,"fear, nervousness, sadness, annoyance","fear, nervousness, sadness",annoyance,
+593,"joy, love, admiration, sadness, grief",,"joy, love, admiration, sadness, grief",
+you002748,"love, caring, gratitude, relief, sadness",,"love, caring, gratitude, relief, sadness",
+30114,"fear, nervousness, anger, annoyance","anger, disapproval","fear, nervousness, annoyance",disapproval
+you002641,"admiration, gratitude, approval, realization","gratitude, relief, realization","admiration, approval",relief
+x001522,"love, desire, optimism, caring","optimism, relief, realization","love, desire, caring","relief, realization"
+1755,"amusement, realization, disappointment, annoyance","anger, annoyance, disapproval","amusement, realization, disappointment","anger, disapproval"
+5726,"excitement, joy, admiration, approval","excitement, joy, admiration",approval,
+469,"amusement, excitement, desire, pride","confusion, disapproval","amusement, excitement, desire, pride","confusion, disapproval"
+2081,"caring, fear, sadness, grief, anger","disappointment, sadness, grief, anger","caring, fear",disappointment
+1947,"joy, love, desire, optimism","love, desire, optimism, caring, sadness",joy,"caring, sadness"
+16010,"love, optimism, caring, gratitude","love, caring, gratitude",optimism,
+18288,"love, caring, sadness, grief","love, caring","sadness, grief",
+3832,"desire, caring, realization, sadness",admiration,"desire, caring, realization, sadness",admiration
+18541,"love, caring, gratitude, realization, annoyance","optimism, realization","love, caring, gratitude, annoyance",optimism
+1051,"amusement, love, desire, admiration","amusement, excitement, joy, love","desire, admiration","excitement, joy"
+16719,"amusement, fear, grief, disgust",,"amusement, fear, grief, disgust",
+32516,"caring, realization, sadness, grief","joy, optimism, caring","realization, sadness, grief","joy, optimism"
+563,"surprise, curiosity, confusion, disappointment, annoyance","realization, surprise, confusion","curiosity, disappointment, annoyance",realization
+1361,"love, desire, optimism, caring, disapproval",,"love, desire, optimism, caring, disapproval",
